@@ -16,6 +16,7 @@
 @import './tokens/spacing.css';
 @import './tokens/radius.css';
 @import './tokens/grid.css';
+@import './tokens/icons.css';
 
 /* --- Base -------------------------------------------------------------------- */
 @import './base/fonts.css';
