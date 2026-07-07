@@ -1,0 +1,22 @@
+/* =============================================================================
+   DESIGN SYSTEM — STYLE ENTRY POINT
+   AI Memory System
+   =============================================================================
+   Import order is intentional:
+     1. Design tokens  (CSS custom properties — no cascade side effects)
+     2. Base           (font declarations + CSS reset)
+
+   This file is imported once, in src/lib/styles/index.css, which is then
+   imported by src/app.css → src/routes/+layout.svelte.
+   ============================================================================= */
+
+/* --- Design Tokens ----------------------------------------------------------- */
+@import './tokens/colors.css';
+@import './tokens/typography.css';
+@import './tokens/spacing.css';
+@import './tokens/radius.css';
+@import './tokens/grid.css';
+
+/* --- Base -------------------------------------------------------------------- */
+@import './base/fonts.css';
+@import './base/reset.css';

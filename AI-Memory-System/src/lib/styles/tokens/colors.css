@@ -1,0 +1,114 @@
+/* =============================================================================
+   COLOR TOKENS
+   Design System: AI Memory System
+   =============================================================================
+   Structure:
+     1. Primitive palette  — raw color values, all named by hue + step
+     2. Semantic tokens    — purpose-driven aliases that components consume
+
+   Rule: Components reference semantic tokens only (e.g. --color-bg-surface).
+         Never reference primitives directly in component CSS.
+   ============================================================================= */
+
+:root {
+
+  /* ---------------------------------------------------------------------------
+     PRIMITIVE PALETTE
+     --------------------------------------------------------------------------- */
+
+  /* Neutral ------------------------------------------------------------------ */
+  --color-neutral-50:  #F8FAFC;
+  --color-neutral-400: #94A3B8;
+  --color-neutral-500: #64748B;
+  --color-neutral-600: #475569;
+  --color-neutral-700: #283548;
+  --color-neutral-800: #1F2A3A;
+  --color-neutral-850: #141D2D;
+  --color-neutral-900: #0F1623;
+  --color-neutral-950: #070B12;
+
+  /* Purple — primary accent, AI highlights, active states -------------------- */
+  --color-purple-500: #8B5CF6;
+  --color-purple-600: #7C3AED;
+  --color-purple-700: #6D28D9;
+
+  /* Blue — interactive elements, links, informational ----------------------- */
+  --color-blue-400: #38BDF8;
+  --color-blue-500: #3B82F6;
+  --color-blue-600: #2563EB;
+  --color-blue-700: #1D4ED8;
+
+  /* Teal — secondary accent, data visualization ----------------------------- */
+  --color-teal-500: #14B8A6;
+
+  /* Green — success, positive indicators ------------------------------------ */
+  --color-green-500: #10B981;
+
+  /* Yellow — warnings, memory highlights ------------------------------------ */
+  --color-yellow-400: #FACC15;
+
+  /* Orange — attention, usage indicators ------------------------------------ */
+  --color-orange-500: #F97316;
+
+  /* Red — errors, destructive actions --------------------------------------- */
+  --color-red-500: #EF4444;
+
+  /* Base -------------------------------------------------------------------- */
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+
+
+  /* ---------------------------------------------------------------------------
+     SEMANTIC TOKENS
+     Components always reference these, never the primitives above.
+     --------------------------------------------------------------------------- */
+
+  /* Background layers -------------------------------------------------------- */
+  --color-bg-base:     var(--color-neutral-950);  /* deepest backdrop */
+  --color-bg-primary:  var(--color-neutral-900);  /* main app background */
+  --color-bg-surface:  var(--color-neutral-850);  /* cards, side panels */
+  --color-bg-elevated: var(--color-neutral-800);  /* modals, dropdowns */
+  --color-bg-overlay:  var(--color-neutral-700);  /* tooltips, popovers */
+
+  /* Text --------------------------------------------------------------------- */
+  --color-text-primary:   var(--color-neutral-50);   /* body copy, headings */
+  --color-text-secondary: var(--color-neutral-400);  /* supporting copy */
+  --color-text-muted:     var(--color-neutral-500);  /* placeholder, hint */
+  --color-text-disabled:  var(--color-neutral-600);  /* disabled state */
+  --color-text-inverse:   var(--color-neutral-950);  /* text on light surfaces */
+
+  /* Borders ------------------------------------------------------------------ */
+  --color-border-subtle:  var(--color-neutral-850);  /* hairline separators */
+  --color-border-default: var(--color-neutral-800);  /* standard borders */
+  --color-border-strong:  var(--color-neutral-700);  /* emphasized borders */
+  --color-border-focus:   var(--color-purple-500);   /* keyboard focus ring */
+
+  /* Accent — primary (purple) ------------------------------------------------ */
+  --color-accent-default:  var(--color-purple-500);
+  --color-accent-hover:    var(--color-purple-600);
+  --color-accent-active:   var(--color-purple-700);
+  --color-accent-subtle:   rgba(139, 92, 246, 0.12);  /* tinted fill @12% */
+  --color-accent-glow:     rgba(139, 92, 246, 0.24);  /* glow effect @24% */
+
+  /* Interactive — secondary (blue) ------------------------------------------- */
+  --color-interactive-default: var(--color-blue-500);
+  --color-interactive-hover:   var(--color-blue-600);
+  --color-interactive-active:  var(--color-blue-700);
+  --color-interactive-subtle:  rgba(59, 130, 246, 0.12);
+
+  /* Status ------------------------------------------------------------------- */
+  --color-status-success:        var(--color-green-500);
+  --color-status-success-subtle: rgba(16, 185, 129, 0.12);
+  --color-status-warning:        var(--color-yellow-400);
+  --color-status-warning-subtle: rgba(250, 204, 21, 0.12);
+  --color-status-error:          var(--color-red-500);
+  --color-status-error-subtle:   rgba(239, 68, 68, 0.12);
+  --color-status-info:           var(--color-blue-400);
+  --color-status-info-subtle:    rgba(56, 189, 248, 0.12);
+
+  /* Data / AI domain --------------------------------------------------------- */
+  --color-data-memory:  var(--color-purple-500);  /* memory nodes */
+  --color-data-context: var(--color-teal-500);    /* context links */
+  --color-data-link:    var(--color-blue-400);    /* relationship edges */
+  --color-data-alert:   var(--color-orange-500);  /* memory decay / warnings */
+}

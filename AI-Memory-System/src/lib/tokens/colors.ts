@@ -1,0 +1,59 @@
+/**
+ * Color Design Tokens — AI Memory System
+ *
+ * TypeScript mirror of src/lib/styles/tokens/colors.css.
+ * Use these constants when token values are needed in TS logic:
+ *   - Canvas / WebGL rendering
+ *   - Chart / data-vis libraries
+ *   - Programmatic style generation
+ *
+ * In component CSS, always prefer: var(--color-*)
+ */
+
+// ---------------------------------------------------------------------------
+// Primitive palette
+// ---------------------------------------------------------------------------
+
+export const colorPrimitive = {
+  neutral: {
+    50:  '#F8FAFC',
+    400: '#94A3B8',
+    500: '#64748B',
+    600: '#475569',
+    700: '#283548',
+    800: '#1F2A3A',
+    850: '#141D2D',
+    900: '#0F1623',
+    950: '#070B12',
+  },
+  purple: {
+    500: '#8B5CF6',
+    600: '#7C3AED',
+    700: '#6D28D9',
+  },
+  blue: {
+    400: '#38BDF8',
+    500: '#3B82F6',
+    600: '#2563EB',
+    700: '#1D4ED8',
+  },
+  teal: {
+    500: '#14B8A6',
+  },
+  green: {
+    500: '#10B981',
+  },
+  yellow: {
+    400: '#FACC15',
+  },
+  orange: {
+    500: '#F97316',
+  },
+  red: {
+    500: '#EF4444',
+  },
+  white: '#FFFFFF',
+  black: '#000000',
+} as const;
+
+export type ColorPrimitive = typeof colorPrimitive;

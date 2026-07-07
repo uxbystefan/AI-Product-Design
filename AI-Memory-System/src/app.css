@@ -1,0 +1,8 @@
+/* =============================================================================
+   APP GLOBAL CSS — AI Memory System
+   =============================================================================
+   Single entry point. Imports the design system style barrel.
+   Imported once in src/routes/+layout.svelte.
+   ============================================================================= */
+
+@import '$lib/styles/index.css';

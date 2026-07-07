@@ -1,0 +1,146 @@
+/* =============================================================================
+   TYPOGRAPHY TOKENS
+   Design System: AI Memory System
+   =============================================================================
+   Structure:
+     1. Font family
+     2. Primitive scale  — font-size, font-weight, line-height, letter-spacing
+     3. Composite tokens — one set per named text style (size + weight + leading)
+
+   Rule: Components use composite tokens (--typography-h1-size, etc.).
+         Primitive scale tokens are building blocks, not for direct use.
+   ============================================================================= */
+
+:root {
+
+  /* ---------------------------------------------------------------------------
+     FONT FAMILY
+     --------------------------------------------------------------------------- */
+  --font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Helvetica, Arial, sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code',
+    Consolas, 'Courier New', monospace;
+
+
+  /* ---------------------------------------------------------------------------
+     FONT SIZE — primitive scale  (px reference at 16px root)
+     --------------------------------------------------------------------------- */
+  --font-size-12: 0.75rem;     /*  12px */
+  --font-size-13: 0.8125rem;   /*  13px */
+  --font-size-14: 0.875rem;    /*  14px */
+  --font-size-16: 1rem;        /*  16px */
+  --font-size-18: 1.125rem;    /*  18px */
+  --font-size-20: 1.25rem;     /*  20px */
+  --font-size-24: 1.5rem;      /*  24px */
+  --font-size-32: 2rem;        /*  32px */
+  --font-size-40: 2.5rem;      /*  40px */
+
+
+  /* ---------------------------------------------------------------------------
+     FONT WEIGHT
+     --------------------------------------------------------------------------- */
+  --font-weight-regular:  400;
+  --font-weight-medium:   500;
+  --font-weight-semibold: 600;
+  --font-weight-bold:     700;
+
+
+  /* ---------------------------------------------------------------------------
+     LINE HEIGHT
+     --------------------------------------------------------------------------- */
+  --line-height-none:    1;
+  --line-height-tight:   1.15;
+  --line-height-snug:    1.25;
+  --line-height-normal:  1.4;
+  --line-height-relaxed: 1.5;
+  --line-height-loose:   1.625;
+
+
+  /* ---------------------------------------------------------------------------
+     LETTER SPACING
+     --------------------------------------------------------------------------- */
+  --letter-spacing-tighter: -0.03em;
+  --letter-spacing-tight:   -0.01em;
+  --letter-spacing-normal:   0em;
+  --letter-spacing-wide:     0.02em;
+  --letter-spacing-wider:    0.05em;
+  --letter-spacing-widest:   0.1em;
+
+
+  /* ---------------------------------------------------------------------------
+     COMPOSITE TYPOGRAPHY TOKENS
+     One variable group per named style. Components bind to these.
+     --------------------------------------------------------------------------- */
+
+  /* Display — 40 / Bold */
+  --typography-display-size:     var(--font-size-40);
+  --typography-display-weight:   var(--font-weight-bold);
+  --typography-display-leading:  var(--line-height-tight);
+  --typography-display-tracking: var(--letter-spacing-tighter);
+
+  /* H1 — 32 / Bold */
+  --typography-h1-size:     var(--font-size-32);
+  --typography-h1-weight:   var(--font-weight-bold);
+  --typography-h1-leading:  var(--line-height-tight);
+  --typography-h1-tracking: var(--letter-spacing-tight);
+
+  /* H2 — 24 / SemiBold */
+  --typography-h2-size:     var(--font-size-24);
+  --typography-h2-weight:   var(--font-weight-semibold);
+  --typography-h2-leading:  var(--line-height-snug);
+  --typography-h2-tracking: var(--letter-spacing-tight);
+
+  /* H3 — 20 / SemiBold */
+  --typography-h3-size:     var(--font-size-20);
+  --typography-h3-weight:   var(--font-weight-semibold);
+  --typography-h3-leading:  var(--line-height-snug);
+  --typography-h3-tracking: var(--letter-spacing-normal);
+
+  /* H4 — 18 / Medium */
+  --typography-h4-size:     var(--font-size-18);
+  --typography-h4-weight:   var(--font-weight-medium);
+  --typography-h4-leading:  var(--line-height-normal);
+  --typography-h4-tracking: var(--letter-spacing-normal);
+
+  /* Body Large — 16 / Regular */
+  --typography-body-lg-size:     var(--font-size-16);
+  --typography-body-lg-weight:   var(--font-weight-regular);
+  --typography-body-lg-leading:  var(--line-height-relaxed);
+  --typography-body-lg-tracking: var(--letter-spacing-normal);
+
+  /* Body Medium — 14 / Regular */
+  --typography-body-md-size:     var(--font-size-14);
+  --typography-body-md-weight:   var(--font-weight-regular);
+  --typography-body-md-leading:  var(--line-height-relaxed);
+  --typography-body-md-tracking: var(--letter-spacing-normal);
+
+  /* Label — 13 / Medium */
+  --typography-label-size:     var(--font-size-13);
+  --typography-label-weight:   var(--font-weight-medium);
+  --typography-label-leading:  var(--line-height-normal);
+  --typography-label-tracking: var(--letter-spacing-wide);
+
+  /* Caption — 12 / Medium */
+  --typography-caption-size:     var(--font-size-12);
+  --typography-caption-weight:   var(--font-weight-medium);
+  --typography-caption-leading:  var(--line-height-normal);
+  --typography-caption-tracking: var(--letter-spacing-wide);
+
+  /* Button — 14 / SemiBold */
+  --typography-button-size:     var(--font-size-14);
+  --typography-button-weight:   var(--font-weight-semibold);
+  --typography-button-leading:  var(--line-height-none);
+  --typography-button-tracking: var(--letter-spacing-wide);
+
+  /* Numbers XL — 32 / Bold */
+  --typography-number-xl-size:     var(--font-size-32);
+  --typography-number-xl-weight:   var(--font-weight-bold);
+  --typography-number-xl-leading:  var(--line-height-none);
+  --typography-number-xl-tracking: var(--letter-spacing-tighter);
+
+  /* Numbers M — 24 / SemiBold */
+  --typography-number-md-size:     var(--font-size-24);
+  --typography-number-md-weight:   var(--font-weight-semibold);
+  --typography-number-md-leading:  var(--line-height-none);
+  --typography-number-md-tracking: var(--letter-spacing-tight);
+}

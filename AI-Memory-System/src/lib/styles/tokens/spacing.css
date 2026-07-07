@@ -1,0 +1,79 @@
+/* =============================================================================
+   SPACING TOKENS
+   Design System: AI Memory System
+   =============================================================================
+   Built on an 8px base grid.
+   Steps: 4 · 8 · 12 · 16 · 20 · 24 · 32 · 40 · 48 · 64 · 80 · 96
+
+   Structure:
+     1. Primitive scale  — --space-{n} where n = step number
+     2. Semantic aliases — named by use (xs/sm/md/lg/xl/…)
+     3. Domain aliases   — component, stack, inline, section
+   ============================================================================= */
+
+:root {
+
+  /* ---------------------------------------------------------------------------
+     PRIMITIVE SCALE
+     --------------------------------------------------------------------------- */
+  --space-1:  0.25rem;   /*  4px */
+  --space-2:  0.5rem;    /*  8px */
+  --space-3:  0.75rem;   /* 12px */
+  --space-4:  1rem;      /* 16px */
+  --space-5:  1.25rem;   /* 20px */
+  --space-6:  1.5rem;    /* 24px */
+  --space-8:  2rem;      /* 32px */
+  --space-10: 2.5rem;    /* 40px */
+  --space-12: 3rem;      /* 48px */
+  --space-16: 4rem;      /* 64px */
+  --space-20: 5rem;      /* 80px */
+  --space-24: 6rem;      /* 96px */
+
+
+  /* ---------------------------------------------------------------------------
+     SEMANTIC ALIASES — generic size names
+     --------------------------------------------------------------------------- */
+  --spacing-xs:  var(--space-1);   /*  4px */
+  --spacing-sm:  var(--space-2);   /*  8px */
+  --spacing-md:  var(--space-4);   /* 16px */
+  --spacing-lg:  var(--space-6);   /* 24px */
+  --spacing-xl:  var(--space-8);   /* 32px */
+  --spacing-2xl: var(--space-10);  /* 40px */
+  --spacing-3xl: var(--space-12);  /* 48px */
+  --spacing-4xl: var(--space-16);  /* 64px */
+  --spacing-5xl: var(--space-20);  /* 80px */
+  --spacing-6xl: var(--space-24);  /* 96px */
+
+
+  /* ---------------------------------------------------------------------------
+     DOMAIN ALIASES
+     Use these inside component CSS for clarity of intent.
+     --------------------------------------------------------------------------- */
+
+  /* Component — inner padding */
+  --spacing-component-xs: var(--space-1);   /*  4px — icon gap, tight tag */
+  --spacing-component-sm: var(--space-2);   /*  8px — compact padding */
+  --spacing-component-md: var(--space-3);   /* 12px — standard padding */
+  --spacing-component-lg: var(--space-4);   /* 16px — generous padding */
+  --spacing-component-xl: var(--space-6);   /* 24px — section inner padding */
+
+  /* Stack — vertical rhythm between elements */
+  --spacing-stack-xs: var(--space-1);   /*  4px */
+  --spacing-stack-sm: var(--space-2);   /*  8px */
+  --spacing-stack-md: var(--space-4);   /* 16px */
+  --spacing-stack-lg: var(--space-6);   /* 24px */
+  --spacing-stack-xl: var(--space-8);   /* 32px */
+
+  /* Inline — horizontal gaps between elements */
+  --spacing-inline-xs: var(--space-1);  /*  4px */
+  --spacing-inline-sm: var(--space-2);  /*  8px */
+  --spacing-inline-md: var(--space-3);  /* 12px */
+  --spacing-inline-lg: var(--space-4);  /* 16px */
+  --spacing-inline-xl: var(--space-5);  /* 20px */
+
+  /* Section — vertical rhythm between page sections */
+  --spacing-section-sm: var(--space-10);  /* 40px */
+  --spacing-section-md: var(--space-12);  /* 48px */
+  --spacing-section-lg: var(--space-16);  /* 64px */
+  --spacing-section-xl: var(--space-20);  /* 80px */
+}

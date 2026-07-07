@@ -1,0 +1,48 @@
+/* =============================================================================
+   BORDER RADIUS TOKENS
+   Design System: AI Memory System
+   =============================================================================
+   Structure:
+     1. Primitive scale  — raw values
+     2. Semantic aliases — sm/md/lg/xl/2xl/full
+     3. Component aliases — button, input, card, modal, badge, etc.
+   ============================================================================= */
+
+:root {
+
+  /* ---------------------------------------------------------------------------
+     PRIMITIVE SCALE
+     --------------------------------------------------------------------------- */
+  --radius-8:    0.5rem;    /*  8px */
+  --radius-12:   0.75rem;   /* 12px */
+  --radius-16:   1rem;      /* 16px */
+  --radius-20:   1.25rem;   /* 20px */
+  --radius-24:   1.5rem;    /* 24px */
+  --radius-pill: 9999px;    /* fully rounded pill */
+
+
+  /* ---------------------------------------------------------------------------
+     SEMANTIC ALIASES
+     --------------------------------------------------------------------------- */
+  --radius-sm:   var(--radius-8);    /* subtle rounding */
+  --radius-md:   var(--radius-12);   /* default rounding */
+  --radius-lg:   var(--radius-16);   /* card-level rounding */
+  --radius-xl:   var(--radius-20);   /* large panel rounding */
+  --radius-2xl:  var(--radius-24);   /* modal / sheet rounding */
+  --radius-full: var(--radius-pill); /* fully rounded */
+
+
+  /* ---------------------------------------------------------------------------
+     COMPONENT ALIASES
+     --------------------------------------------------------------------------- */
+  --radius-button:  var(--radius-md);    /* standard button */
+  --radius-input:   var(--radius-sm);    /* form input, textarea */
+  --radius-card:    var(--radius-lg);    /* content card */
+  --radius-panel:   var(--radius-lg);    /* side panel, drawer */
+  --radius-modal:   var(--radius-2xl);   /* modal / dialog */
+  --radius-tooltip: var(--radius-sm);    /* tooltip bubble */
+  --radius-badge:   var(--radius-full);  /* status badge */
+  --radius-avatar:  var(--radius-full);  /* user avatar */
+  --radius-chip:    var(--radius-full);  /* tag / chip */
+  --radius-tag:     var(--radius-sm);    /* label tag (squared) */
+}
