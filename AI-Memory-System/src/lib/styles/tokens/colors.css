@@ -52,6 +52,8 @@
 
   /* Red — errors, destructive actions --------------------------------------- */
   --color-red-500: #EF4444;
+  --color-red-600: #DC2626;
+  --color-red-700: #B91C1C;
 
   /* Base -------------------------------------------------------------------- */
   --color-white: #FFFFFF;
@@ -78,7 +80,7 @@
   --color-text-inverse:   var(--color-neutral-950);  /* text on light surfaces */
 
   /* Borders ------------------------------------------------------------------ */
-  --color-border-subtle:  var(--color-neutral-850);  /* hairline separators */
+  --color-border-subtle:  var(--color-neutral-700);  /* hairline separators */
   --color-border-default: var(--color-neutral-800);  /* standard borders */
   --color-border-strong:  var(--color-neutral-700);  /* emphasized borders */
   --color-border-focus:   var(--color-purple-500);   /* keyboard focus ring */
