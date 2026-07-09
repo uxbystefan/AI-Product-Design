@@ -28,9 +28,9 @@
   --color-neutral-950: #070B12;
 
   /* Purple — primary accent, AI highlights, active states -------------------- */
-  --color-purple-500: #8B5CF6;
-  --color-purple-600: #7C3AED;
-  --color-purple-700: #6D28D9;
+  --color-purple-500: #7C3AED;
+  --color-purple-600: #6D28D9;
+  --color-purple-700: #5B21B6;
 
   /* Blue — interactive elements, links, informational ----------------------- */
   --color-blue-400: #38BDF8;
@@ -89,8 +89,8 @@
   --color-accent-default:  var(--color-purple-500);
   --color-accent-hover:    var(--color-purple-600);
   --color-accent-active:   var(--color-purple-700);
-  --color-accent-subtle:   rgba(139, 92, 246, 0.12);  /* tinted fill @12% */
-  --color-accent-glow:     rgba(139, 92, 246, 0.24);  /* glow effect @24% */
+  --color-accent-subtle:   rgba(124, 58, 237, 0.12);  /* tinted fill @12% */
+  --color-accent-glow:     rgba(124, 58, 237, 0.24);  /* glow effect @24% */
 
   /* Interactive — secondary (blue) ------------------------------------------- */
   --color-interactive-default: var(--color-blue-500);
@@ -107,6 +107,10 @@
   --color-status-error-subtle:   rgba(239, 68, 68, 0.12);
   --color-status-info:           var(--color-blue-400);
   --color-status-info-subtle:    rgba(56, 189, 248, 0.12);
+
+  /* Button — primary variant ------------------------------------------------- */
+  --color-button-primary-disabled-bg:   var(--color-neutral-700);  /* disabled background */
+  --color-button-primary-disabled-text: var(--color-neutral-400);  /* disabled label */
 
   /* Data / AI domain --------------------------------------------------------- */
   --color-data-memory:  var(--color-purple-500);  /* memory nodes */

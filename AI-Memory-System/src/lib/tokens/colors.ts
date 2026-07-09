@@ -27,9 +27,9 @@ export const colorPrimitive = {
     950: '#070B12',
   },
   purple: {
-    500: '#8B5CF6',
-    600: '#7C3AED',
-    700: '#6D28D9',
+    500: '#7C3AED',
+    600: '#6D28D9',
+    700: '#5B21B6',
   },
   blue: {
     400: '#38BDF8',
@@ -68,6 +68,10 @@ export const colorSemantic = {
   border: {
     default: colorPrimitive.neutral[800],  // Neutral/800
     subtle:  colorPrimitive.neutral[700],  // Neutral/700
+  },
+  button: {
+    primaryDisabledBg:   colorPrimitive.neutral[700],  // Neutral/700
+    primaryDisabledText: colorPrimitive.neutral[400],  // Neutral/400
   },
 } as const;
 
