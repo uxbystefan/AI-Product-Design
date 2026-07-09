@@ -1,7 +1,5 @@
 <script lang="ts">
-  // Design system initialised. Components will be added in subsequent steps.
+  import ButtonDemo from '$lib/components/ui/ButtonDemo.svelte';
 </script>
 
-<main>
-  <p>AI Memory System — design system ready.</p>
-</main>
+<ButtonDemo />
